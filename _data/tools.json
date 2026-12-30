@@ -1331,6 +1331,14 @@
     "featured": false
   },
   {
+    "name": "PayoutZero",
+    "url": "https://effe88.github.io/payoutzero/",
+    "description": "Browser-local e-commerce CSV converter turning Etsy, Shopify, Amazon, and Stripe payouts into balanced QuickBooks Online and Xero journals offline.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
