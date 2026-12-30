@@ -1331,6 +1331,14 @@
     "featured": false
   },
   {
+    "name": "CAMTrueUp",
+    "url": "https://effe88.github.io/camtrueup/",
+    "description": "Browser-local commercial real estate NNN and CAM reconciliation calculator auditing QuickBooks, Xero, AppFolio, and Buildium CSVs into Excel workbooks.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
